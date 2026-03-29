@@ -43,7 +43,7 @@ jobs:
                   pull_number: context.issue.number
             });
             core.exportVariable('pr_sha', pr.data.head.sha)
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           ref: ${{ env.pr_sha }}
           submodules: recursive
